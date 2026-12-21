@@ -8,9 +8,7 @@
 
 Ask your AI assistant to find the jobs that fit you, tailor your résumé and track your applications. JobDeputy does the work, and nothing is sent until you click Submit.
 
-<div align="center">
-<img src="assistant-chat.svg" alt="An example chat, shown step by step: someone asks their AI assistant which backend jobs fit them best and to tailor their résumé. The assistant uses JobDeputy to read their matches and save a draft résumé, then lists three jobs. The person reviews the résumé and clicks Submit." width="720">
-</div>
+<img src="flow.svg" alt="The JobDeputy flow in five steps, each shown in a different AI app. Connect, in Claude: you sign in once and choose what the assistant may do. Find, in OpenAI Codex: it searches open jobs with your saved filters. Rate, in VS Code: your AI rates each job against your résumé and saves the ratings. Tailor, in Cursor: it saves a tailored résumé and a cover letter for you to review. Apply, in Gemini CLI: the form is prepared, you review it and click Submit, and the application is recorded." width="100%">
 
 - **Open source.** Everything is in [jobdeputy/jobdeputy](https://github.com/jobdeputy/jobdeputy), under the AGPL-3.0 license.
 - **Private beta.** Accounts at [jobdeputy.com](https://jobdeputy.com) are by invitation for now.
