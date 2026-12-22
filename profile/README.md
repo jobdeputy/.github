@@ -4,7 +4,7 @@
 
 **[Website](https://jobdeputy.com) · [The code](https://github.com/jobdeputy/jobdeputy) · [Connect your AI](https://github.com/jobdeputy/jobdeputy#connect-your-ai) · [Help](https://jobdeputy.com/help) · [Discussions](https://github.com/jobdeputy/jobdeputy/discussions)**
 
-**[LinkedIn](https://www.linkedin.com/company/jobdeputy) · [YouTube](https://www.youtube.com/@jobdeputy)**
+**[LinkedIn](https://www.linkedin.com/company/jobdeputy) · [YouTube](https://www.youtube.com/@jobdeputy) · [Instagram](https://www.instagram.com/jobdeputy)**
 
 </div>
 
