@@ -4,6 +4,8 @@
 
 **[Website](https://jobdeputy.com) · [The code](https://github.com/jobdeputy/jobdeputy) · [Connect your AI](https://github.com/jobdeputy/jobdeputy#connect-your-ai) · [Help](https://jobdeputy.com/help) · [Discussions](https://github.com/jobdeputy/jobdeputy/discussions)**
 
+**[LinkedIn](https://www.linkedin.com/company/jobdeputy) · [YouTube](https://www.youtube.com/@jobdeputy)**
+
 </div>
 
 Ask your AI assistant to find the jobs that fit you, tailor your résumé and track your applications. JobDeputy does the work, and nothing is sent until you click Submit.
